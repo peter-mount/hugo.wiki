@@ -13,7 +13,7 @@ Not really necessary as docker will do this but the following command will insta
 To save time you can create a script to run hugo. Create a new file called hugo.sh with the following content:
 
     #!/bin/sh
-    docker run -i --rm -v $(pwd):/work -u $(id -u) -p 1313:1313 area51/hugo $@
+    docker run -i --rm -v $(pwd):/work -u $(id -u) -p 1313:1313 area51/hugo hugo $@
 
 Then mark it as executable with `chmod +x hugo.sh` and place it in your search path.
 
@@ -43,7 +43,7 @@ See themes.gohugo.io for a list of themes to consider. This quickstart uses the 
 
 Edit the newly created content file if you want. Now, start the Hugo server with drafts enabled:
 
-    hugo.sh hugo server -D --bind 0.0.0.0
+    hugo.sh server -D --bind 0.0.0.0
     
                        | EN  
     +------------------+----+

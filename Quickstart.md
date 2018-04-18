@@ -8,6 +8,8 @@ Not really necessary as docker will do this but the following command will insta
 
     docker pull area51/hugo
 
+**Note:** This is the same if you are on amd64 or arm64 - the latest tag is a multiarch image so docker will download the correct layers for your platform.
+
 ### Step 1.1: convenience script
 
 To save time you can create a script to run hugo. Create a new file called hugo.sh with the following content:

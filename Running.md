@@ -2,7 +2,7 @@
 
 To run the image on any supported platform you need to use the following in the base directory of your site:
 
-`docker run -it --rm -v $(pwd):/work -u $(id -u) area51:hugo command...`
+`docker run -it --rm -v $(pwd):/work -u $(id -u) area51/hugo command...`
 
 where:
 * $(pwd) is the current directory
